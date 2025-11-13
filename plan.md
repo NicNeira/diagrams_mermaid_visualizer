@@ -118,7 +118,7 @@ diagrams_mermaid_visualizer/
 - [x] Configurar CSS variables para tema oscuro en globals.css
 
 ### Fase 2: Sistema de Persistencia (1 hora)
-- [ ] Crear tipos TypeScript para diagramas
+- [x] Crear tipos TypeScript para diagramas
   ```typescript
   interface Diagram {
     id: string;
@@ -128,7 +128,7 @@ diagrams_mermaid_visualizer/
     updatedAt: number;
   }
   ```
-- [ ] Implementar servicio de localStorage (storageService.ts)
+- [x] Implementar servicio de localStorage (storageService.ts)
   - Métodos: save, load, delete, getAll
   - Manejo de errores
   - Serialización/deserialización
@@ -136,6 +136,7 @@ diagrams_mermaid_visualizer/
 ### Fase 3: Componentes Core (3-4 horas)
 
 #### Editor de Código
+<!-- TODO: Continuar desde aqui ya que al parecer hay problemas con shadcn y la vpn -->
 - [ ] Componente Editor con textarea
 - [ ] Syntax highlighting básico (opcional)
 - [ ] Auto-resize del textarea
